@@ -1,5 +1,6 @@
-<img width="250" height="175" alt="ag" src="https://github.com/user-attachments/assets/163f736f-a456-4f27-9ec0-19787cc09d4e" />
-<p align="center">
+
+<img width="735" height="460" alt="so5 - sp2  enneagram _ enneahumans by Matrixx_@useri6bvwtcsn3 on tiktok" src="https://github.com/user-attachments/assets/1bf8b3ee-ce9e-410d-8802-1114ff25088b" />
+
   <p>i</p>
   &nbsp; &nbsp;
   <p>love</p>
@@ -9,3 +10,4 @@
   <p>of</p>
   &nbsp; &nbsp;
   <p>terror</p>
+</p>
