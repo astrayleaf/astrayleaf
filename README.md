@@ -1,4 +1,5 @@
 <p align="center">
-<img width="735" height="460" alt="so5 - sp2  enneagram _ enneahumans by Matrixx_@useri6bvwtcsn3 on tiktok" src="https://github.com/user-attachments/assets/1bf8b3ee-ce9e-410d-8802-1114ff25088b" />
-<p align="center">objects of terror fan</p>
-<p align="center"><a href="https://aleealee.atabook.org">ata</a></p>
+<img width="2048" height="1536" alt="image-d477-gradientmap pro" src="https://github.com/user-attachments/assets/ed88d61d-20b3-4b20-909a-df7a30b0d720" />
+<p align="center">
+  $\color{#45444B}\text{when u wake up next 2 him in the middle of the night}$
+</p>
