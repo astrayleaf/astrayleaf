@@ -1,4 +1,4 @@
-<p align="center"><img width="900" height="220" alt="tumblr_92569bc596190d28d2a584a6e1c72871_3202267c_400" src="https://github.com/user-attachments/assets/c65abfb0-3605-4ecd-9b61-4d8a1e240e7e" />
+<p align="center"><img width="900" height="120" alt="tumblr_92569bc596190d28d2a584a6e1c72871_3202267c_400" src="https://github.com/user-attachments/assets/c65abfb0-3605-4ecd-9b61-4d8a1e240e7e" />
 <p align="center">
 <img width="948" height="745" alt="image-d477-gradientmap pro" src="https://github.com/user-attachments/assets/ed88d61d-20b3-4b20-909a-df7a30b0d720" />
 <p align="center">
